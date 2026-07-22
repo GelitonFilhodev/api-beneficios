@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "apiuser",
+    "password": "123456",
+    "database": "api_beneficios",
+    "host": "localhost",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "apiuser",
+    "password": "123456",
+    "database": "api_beneficios_test",
+    "host": "localhost",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "apiuser",
+    "password": "123456",
+    "database": "api_beneficios",
+    "host": "localhost",
+    "dialect": "mysql"
+  }
+}
